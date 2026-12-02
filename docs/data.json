@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-24T19:01:14.402328+00:00",
+  "generated_at": "2026-12-02T04:53:08.783940+00:00",
   "generated_at_sl_note": "Times are UTC. Sri Lanka is UTC+5:30.",
-  "new_today_count": 11,
-  "total_count": 216,
+  "new_today_count": 8,
+  "total_count": 217,
   "last_run_status": {
     "worldbank": {
       "ok": true,
       "fetched": 100,
-      "matched": 12
+      "matched": 8
     },
     "reliefweb": {
       "ok": true,
@@ -26,6 +26,119 @@
     }
   },
   "items": [
+    {
+      "id": "25492a2a98595825",
+      "title": "Feasibility Study,  Detailed Design Review, and PPP Transaction Advisory Services for Ashuganj Container Terminal",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00484529",
+      "source": "worldbank",
+      "source_name": "World Bank Procurement Notices",
+      "published": "30-Nov-2026",
+      "snippet": "Accelerating Transport and Trade Connectivity in Eastern South Asia – Bangladesh Phase 1 Project | Bangladesh | Request for Expression of Interest | Quality And Cost-Based Selection |  Memo No. 18.11.0000.181.14.651.26.166&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Date: 30 November 2026  &nbsp;   REQUEST FOR EXPRESSIONS OF INTEREST    (CONSULTING SERVICES &ndash; FIRMS SELECTION)    (Market Approach: Open-International)   &nbsp;  &nbsp;   Country: Bangladesh    Name of the Project: Bangladesh Regional Waterway Transport Project-1 (BRWTP-1)   Financed through: Accelerating Transport and Trade Connectivity in Eastern South Asia (ACCESS) &ndash; Bangladesh Phase 1 Project (P176549)  Credit No.: I",
+      "matched_keywords": [
+        "feasibility study"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "43cd674f4b561872",
+      "title": "Construction/rehabilitation works of flood protection in Chókwe Dyke, Limpopo River Basin – North Section",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00484587",
+      "source": "worldbank",
+      "source_name": "World Bank Procurement Notices",
+      "published": "30-Nov-2026",
+      "snippet": "Regional Climate Resilience Program for Eastern and Southern Africa 1 Project (RCRP1) | Eastern and Southern Africa | Contract Award | Request for Bids |   Contract Award   Project: P180171-Regional Climate Resilience Program for Eastern and Southern Africa 1 Project (RCRP1)  Loan/Credit/TF Info: IDA-E1950  Bid/Contract Reference No: MZ-DNGRH-544201-CW-RFB  Procurement Method: RFB-Request for Bids  Scope of Contract:  Construction/Rehabilitation works of flood protection in Chkw Dyke, Limpopo River Basin  North Section   Notice Version No: 0      Date Notification of Award Issued  (YYYY/MM/DD) 2026/10/14    Duration of Contract   24 Month(s)           Awarded Bidder(s):           ZHONGMEI ENGINEERING GROUP LTD. (331692)  China Country: China   ",
+      "matched_keywords": [
+        "climate",
+        "climate resilience"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "76a5a07d5dfcc473",
+      "title": "PIU Procurement Specialist",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00484638",
+      "source": "worldbank",
+      "source_name": "World Bank Procurement Notices",
+      "published": "30-Nov-2026",
+      "snippet": "GFPP for Lebanon Digital Acceleration Project | Lebanon | Request for Expression of Interest | Individual Consultant Selection |   REQUEST FOR EXPRESSIONS OF INTEREST    (CONSULTING SERVICES &ndash; INDIVIDUAL CONSULTANT SELECTION)   &nbsp;  &nbsp;   Country:   Republic of Lebanon    Borrower: The Government of the Republic of Lebanon    Client:  Office of the Minister of State for Administrative Reform (OMSAR)   Project Name: Lebanon Digital Acceleration Project (LDAP)    Grant No. :  TF0C8895     Project No.:   P181954   &nbsp;   Assignment Title: PIU Procurement Specialist    Reference No .:  LB-OMSAR-580156-CS-INDV   &nbsp;  The Republic of Lebanon has received   financing from the World Bank through the Grant Facil",
+      "matched_keywords": [
+        "World Bank"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "2da64fbd00aacaef",
+      "title": "Supply and Delivery of ICT Equipment: 40No. Desktop Computer (Core i7,16GB,1TB SSD), 10No.High-spec Computer , 10No.Monitor (27\"),10No. Laptops (business),5No.Tablets, 16No.Phones, 4No.Franking Machines, 10No.Laptops (Mac), servers, etc",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00484653",
+      "source": "worldbank",
+      "source_name": "World Bank Procurement Notices",
+      "published": "30-Nov-2026",
+      "snippet": "Housing Finance, Lands and Sustainable Investments | Kenya | Invitation for Bids | Request for Bids |   Republic of Kenya    Request for Bids-Goods    &nbsp;(One-Envelope Bidding Process)    SPECIFIC PROCUREMENT NOTICE        Project name     Housing Finance, Lands and Sustainable Investments (HOFLASI) Project       Project ID     P513352       LOAN NO.     IDA Credits 79860A       Date of publication     Tuesday, 1st&nbsp; December 2026       Name of assignment     Procurement of ICT and Office equipment /furniture      &nbsp;   The Republic of Kenya   has received   financing from the World Bank toward the cost of the Housing Finance, Lands and Sustainable Investments Project (HOFLASI) and i",
+      "matched_keywords": [
+        "World Bank"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "8c7b0933eef74da4",
+      "title": "DISEÑO Y CONSTRUCCION DE TRES (03) PROYECTOS DE RIEGO TECNIFICADO GGE LA MURALLA Y SAN VICENTE ALTO Y BAJO EN ICA Y GGE SHUMAC NUNASH EN HUANUCO",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00484770",
+      "source": "worldbank",
+      "source_name": "World Bank Procurement Notices",
+      "published": "30-Nov-2026",
+      "snippet": "Irrigation for Climate Resilient Agriculture | Peru | Contract Award | Request for Bids |   Contract Award   Project: P179037-Irrigation for Climate Resilient Agriculture  Loan/Credit/TF Info: IBRD-96160  Bid/Contract Reference No: PE-PSI-551159-CW-RFB  Procurement Method: RFB-Solicitud de ofertas  Scope of Contract:  PROYECTO 01: MEJORAMIENTO DEL SERVICIO DE PROVISION DE AGUA PARA RIEGO EN SISTEMA DE RIEGO PARCELARIO DEL GGE LA MURALLA, DISTRITO DE HUANCANO - PROVINCIA DE PISCO-ICA   Notice Version No: 0      Date Notification of Award Issued  (YYYY/MM/DD) 2026/09/09    Duration of Contract   240 Day(s)           Awarded Bidder(s):           QIAN BEI S.R.L (935309)  Cal. los Cerez",
+      "matched_keywords": [
+        "climate"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "c50e518675acefe2",
+      "title": "Hiring of Financial Management Consultant",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00484703",
+      "source": "worldbank",
+      "source_name": "World Bank Procurement Notices",
+      "published": "30-Nov-2026",
+      "snippet": "Nepal Digital Transformation | Nepal | Request for Expression of Interest | Individual Consultant Selection |    Government of Nepal      Ministry of Home Affairs      Department of National ID and Civil Registration      Singhadurbar, Kathmandu    &nbsp;   REQUEST FOR EXPRESSIONS OF INTEREST    FOR INDIVIDUAL CONSULTANT   &nbsp;  &nbsp;    NEPAL      Nepal Digital Transformation Project    Loan No./Credit No./ Grant No.: P511767  &nbsp;   Assignment Title:  Hiring of Financial Management Consultant     Reference No . (as per Procurement Plan): NP-DONIDCR (DIGITAL)-572758-CS-INDV  &nbsp;  The  Government of Nepal   has received  financing from the World Bank toward the cost of the  Nepal Digital Trans",
+      "matched_keywords": [
+        "World Bank"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "5db478921fa90a1d",
+      "title": "PIU Financial Management Specialist",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00484641",
+      "source": "worldbank",
+      "source_name": "World Bank Procurement Notices",
+      "published": "30-Nov-2026",
+      "snippet": "GFPP for Lebanon Digital Acceleration Project | Lebanon | Request for Expression of Interest | Individual Consultant Selection |   REQUEST FOR EXPRESSIONS OF INTEREST    (CONSULTING SERVICES &ndash; INDIVIDUAL CONSULTANT SELECTION)   &nbsp;  &nbsp;   Country:   Republic of Lebanon    Borrower: The Government of the Republic of Lebanon    Client:  Office of the Minister of State for Administrative Reform (OMSAR)   Project Name: Lebanon Digital Acceleration Project (LDAP)    Grant No. :  TF0C8895     Project No.:   P181954   &nbsp;   Assignment Title: PIU Financial Management Specialist     Reference No .:  LB-OMSAR-580157-CS-INDV   &nbsp;  The Republic of Lebanon has received   financing from the World Bank through the G",
+      "matched_keywords": [
+        "World Bank"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "bac405f45a2bc3e1",
+      "title": "DISEÑO Y CONSTRUCCION DE TRES (03) PROYECTOS DE RIEGO TECNIFICADO GGE LA MURALLA Y SAN VICENTE ALTO Y BAJO EN ICA Y GGE SHUMAC NUNASH EN HUANUCO",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00484771",
+      "source": "worldbank",
+      "source_name": "World Bank Procurement Notices",
+      "published": "30-Nov-2026",
+      "snippet": "Irrigation for Climate Resilient Agriculture | Peru | Contract Award | Request for Bids |   Contract Award   Project: P179037-Irrigation for Climate Resilient Agriculture  Loan/Credit/TF Info: IBRD-96160  Bid/Contract Reference No: PE-PSI-551159-CW-RFB  Procurement Method: RFB-Solicitud de ofertas  Scope of Contract:  PROYECTO 2: MEJORAMIENTO DEL SERVICIO DE PROVISION DE AGUA PARA RIEGO EN SISTEMA DE RIEGO PARCELARIO DEL GGE SAN VICENTE ALTO Y BAJO, DISTRITO DE HUANCANO - PISCO - ICA   Notice Version No: 0      Date Notification of Award Issued  (YYYY/MM/DD) 2026/09/08    Duration of Contract   240 Day(s)           Awarded Bidder(s):           QIAN BEI S.R.L (935309)  Cal. los Cere",
+      "matched_keywords": [
+        "climate"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
     {
       "id": "0b10336f63bfdae8",
       "title": "Construction of Canal lining with canal spill at 1+750 in Meda ela canal in sapugoda scheme",
@@ -503,7 +616,7 @@
         "ADB"
       ],
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "5cd8f645426cb9c5",
@@ -3022,106 +3135,6 @@
       ],
       "first_seen": "2026-08-04",
       "last_seen": "2026-08-04"
-    },
-    {
-      "id": "b9efc0263d060695",
-      "title": "System Integrator (SI) for MoMs LMIS Architecture Revitalization, Development, Enhancement, and Providing Implementation Support Services",
-      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00457151",
-      "source": "worldbank",
-      "source_name": "World Bank Procurement Notices",
-      "published": "27-Jul-2026",
-      "snippet": "Labor Market Information and Skills System Transformation for Labor Market Flexibility | Indonesia | Request for Expression of Interest | Quality And Cost-Based Selection |  Request Expression of Interest (REOI)  Consulting Services &ndash; Firm Selection  Number: B-1.5/630/UM.02/VII/2026   SYSTEM INTEGRATOR (SI) FOR MOMS LMIS ARCHITECTURE REVITALIZATION, DEVELOPMENT, ENHANCEMENT, AND PROVIDING IMPLEMENTATION SUPPORT SERVICES   Reference No. ID-MOM-555653-CS-QCBS&nbsp;  Labour Market Information and Skills for Transformation for Labour Market Flexibility Project &ndash; International Bank for Reconstruction and Development &ndash; Loan Number 9636-ID  &nbsp;  The Government of the Republic of Indonesia has received financing from the World Bank toward the cost of",
-      "matched_keywords": [
-        "World Bank"
-      ],
-      "first_seen": "2026-07-28",
-      "last_seen": "2026-07-28"
-    },
-    {
-      "id": "ab1a1c9cdd14f9fb",
-      "title": "Staging Container",
-      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00459060",
-      "source": "worldbank",
-      "source_name": "World Bank Procurement Notices",
-      "published": "27-Jul-2026",
-      "snippet": "Kiribati Digital Government Project | Kiribati | Invitation for Bids | Request for Quotations |   INVITATION TO QUOTE GOODS    &nbsp;   INVITATION TO QUOTE   &nbsp;  Project Title:  Kiribati Digital Connectivity Project &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Date: 27 July 2026  Source of Funding (grant no.):  P176108   Contract name:  &nbsp;Staging Container   Contract Ref:  KI-MICTTD-548383-GO-RFQ   &nbsp;  1. This project is financed by the World Bank through the above funding. The Kiribati Digital Government Project (KDGP) in coordination with the MICT Project Management Unit (PMU) and the KFSU Pr",
-      "matched_keywords": [
-        "World Bank"
-      ],
-      "first_seen": "2026-07-28",
-      "last_seen": "2026-07-28"
-    },
-    {
-      "id": "38aa31e2fc8d52bd",
-      "title": "Serviços de Consultoria para Verificação do Projecto e Supervisão das Obras de Construção das Infra-Estruturas, Acesso Rodoviário E Subestação E Linhas de Ligação da Plataforma Logística da Caála",
-      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00458703",
-      "source": "worldbank",
-      "source_name": "World Bank Procurement Notices",
-      "published": "27-Jul-2026",
-      "snippet": "Accelerating Economic Diversification and Job Creation Project | Angola | Request for Expression of Interest | Quality And Cost-Based Selection |   REPUBLIC OF ANGOLA    MINISTRY OF PLANNING    ACCELERATING ECONOMIC DIVERSIFICATION AND JOB CREATION PROJECT   Loan No.: IBRD-95270  Project ID: P178035   REQUEST FOR EXPRESSIONS OF INTEREST    (CONSULTING SERVICES &ndash; FIRMS SELECTION)   &nbsp;   Assignment Title:  CONSULTING SERVICES FOR PROJECT VERIFICATION AND SUPERVISION OF CONSTRUCTION WORKS FOR INFRASTRUCTURE, ROAD ACCESS, AND SUBSTATION AND CONNECTION LINES OF THE CA&Aacute;LA LOGISTICS PLATFORM   Reference No . 96CS2/MINPLAN/26  The Government of Angola  has received  financing from the World Bank Group&#39;s International Bank f",
-      "matched_keywords": [
-        "World Bank"
-      ],
-      "first_seen": "2026-07-28",
-      "last_seen": "2026-07-28"
-    },
-    {
-      "id": "21b23d010d39004e",
-      "title": "Consulting Services for the Development of an Institutional Strengthening Strategy, Roadmap, and Action Plan for Sustainable Agricultural Land Management in Georgia",
-      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00459055",
-      "source": "worldbank",
-      "source_name": "World Bank Procurement Notices",
-      "published": "27-Jul-2026",
-      "snippet": "Georgia Resilient Agriculture, Irrigation, and Land Project | Georgia | Request for Expression of Interest | Consultant Qualification  Selection |   REQUEST FOR EXPRESSIONS OF INTEREST    (CONSULTING SERVICES &ndash; FIRMS SELECTION)    GEORGIA    Georgia Resilient Agriculture, Irrigation and Land Project   (GRAIL) &ndash; P175629    Loan No. 9504-GE &nbsp;   Assignment title: Consulting Services for the Development of an Institutional Strengthening Strategy, Roadmap, and Action Plan for Sustainable Agricultural Land Management in Georgia    &nbsp;   Reference No .  GR/CS/CQS/15   Georgia has received financing from the World Bank toward the cost of  Georgia Resilient Agriculture, Irrigation and Land (GRAIL)  project and intends to apply",
-      "matched_keywords": [
-        "World Bank"
-      ],
-      "first_seen": "2026-07-28",
-      "last_seen": "2026-07-28"
-    },
-    {
-      "id": "200b87d34deb6479",
-      "title": "National Consultant for Curriculum and Assessment Support.",
-      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00459185",
-      "source": "worldbank",
-      "source_name": "World Bank Procurement Notices",
-      "published": "27-Jul-2026",
-      "snippet": "Windward Islands Sector Transformation for Learning Enhancement | Caribbean | Request for Expression of Interest | Individual Consultant Selection |   REQUEST FOR EXPRESSIONS OF INTEREST    (CONSULTING SERVICES &ndash; Individual Consultants)   &nbsp;   Country:  Grenada  Name of Projects:  Windward Islands Sector Transformation for Learning Enhancement (WISTLE) Project  Grant No: TF-C8596  Assignment Title:  National Consultant for Curriculum and Assessment Support   Reference No.:  GD-MOE-GRENADA-552289-CS-INDV  &nbsp;   Background   The Government of Grenada has received financing from the Global Partnership for Education (GPE) through the World Bank toward the implementation of the Windward Islands Sector Transformation for Learning En",
-      "matched_keywords": [
-        "World Bank"
-      ],
-      "first_seen": "2026-07-28",
-      "last_seen": "2026-07-28"
-    },
-    {
-      "id": "dadc48d644e36cf0",
-      "title": "Compliance Specialist individual consultant",
-      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00457705",
-      "source": "worldbank",
-      "source_name": "World Bank Procurement Notices",
-      "published": "27-Jul-2026",
-      "snippet": "Accelerating Sustainable and Clean Energy and Digital Access Transformation in Sudan | Sudan | Request for Expression of Interest | Individual Consultant Selection |   REQUEST FOR EXPRESSIONS OF INTEREST    (CONSULTING SERVICES &ndash; INDIVIDUAL SELECTION)   &nbsp;  &nbsp;   Country:  Kenya   Project:  Accelerating Sustainable and Clean Energy and Digital Access Transformation in Sudan (Ascent - Sudan) Project Using Multiphase Programmatic Approach Program   Project ID:  P507788   Loan No./Credit No./ Grant No.:  E4720-SD   Assignment Title:  Compliance Specialist   Reference No.: &nbsp;KE-TDB-535550-CS-INDV&nbsp;   The Eastern and Southern Africa Trade and Development Bank (TDB) Group has received financing from the World Bank toward the cost of the  Acc",
-      "matched_keywords": [
-        "World Bank"
-      ],
-      "first_seen": "2026-07-28",
-      "last_seen": "2026-07-28"
-    },
-    {
-      "id": "7dfef451243a43f2",
-      "title": "Furniture and Fixtures for the new PIU Office Building",
-      "url": "https://projects.worldbank.org/en/projects-operations/procurement/notice/OP00459102",
-      "source": "worldbank",
-      "source_name": "World Bank Procurement Notices",
-      "published": "27-Jul-2026",
-      "snippet": "Regional Climate Resilience Program for Eastern and Southern Africa 1 Project (RCRP1) | Eastern and Southern Africa | Invitation for Bids | Request for Bids |  &nbsp;   MINISTRY OF WATER RESOURCES AND IRRIGATION, SOUTH SUDAN   &nbsp;  SPECIFIC PROCUREMENT NOTICE  &nbsp;   Request for Bids Goods    (One-Envelope Bidding Process)   &nbsp;   Country: Republic of South Sudan    Name of Project:   Regional Climate Resilience Program for Eastern and Southern Africa    Contract Title:  Procurement of Furniture and Fixtures for the new PIU Office Building   Grant No.: E-1920-SS &nbsp;   RFB Reference No.:   SS-MWRI-556003-GO-RFB    Issued on:  27th July, 2027  &nbsp;  1. The  Government of the Republic of South Sudan, through the Ministry of Water Resources",
-      "matched_keywords": [
-        "climate",
-        "climate resilience",
-        "water resources"
-      ],
-      "first_seen": "2026-07-28",
-      "last_seen": "2026-07-28"
     }
   ]
 }
